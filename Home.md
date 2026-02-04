@@ -14,4 +14,3 @@ Welcome to the PassivUK_Project_Spring_2026 wiki!
 
 ## 🐞 Coding Best Practices
 * [[Our Approach]]
-* [[A guide to git]]
