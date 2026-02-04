@@ -1,8 +1,8 @@
 Welcome to the PassivUK_Project_Spring_2026 wiki!
 
 ## 📄 Meeting Notes
-* [[Passiv Meeting - 27/01/26]]
-* [[Passiv Meeting - 02/02/26]]
+* [Passiv Meeting - 27/01/26](https://uob.sharepoint.com/:b:/r/teams/grp-grp-passiv/Shared%20Documents/General/Passiv%20Meeting%20Notes/[intro_270126.pdf](https://uob.sharepoint.com/:b:/r/teams/grp-grp-passiv/Shared%20Documents/General/Passiv%20Meeting%20Notes/intro_270126.pdf?csf=1&web=1&e=XaYFhw)?csf=1&web=1&e=XaYFhw)
+* [Passiv Meeting - 02/02/26](https://uob.sharepoint.com/:b:/r/teams/grp-grp-passiv/Shared%20Documents/General/Passiv%20Meeting%20Notes/[data_020226.pdf](https://uob.sharepoint.com/:b:/r/teams/grp-grp-passiv/Shared%20Documents/General/Passiv%20Meeting%20Notes/data_020226.pdf?csf=1&web=1&e=6AjPd4)?csf=1&web=1&e=6AjPd4)
 
 ***
 
