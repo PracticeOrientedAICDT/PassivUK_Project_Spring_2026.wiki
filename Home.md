@@ -4,18 +4,18 @@ Welcome to the PassivUK_Project_Spring_2026 wiki!
 These rotate fortnightly (every 2 weeks)
 
 🧩 Code Control - Izzy
-Keeps GitHub tidy, adds any features, helps with merges
+* Keeps GitHub tidy, adds any features, helps with merges
 
 📋 Scrum Master - Abby
-Creates and assigns tickets.
-Keeps track of progress in the project planner
+* Creates and assigns tickets.
+* Keeps track of progress in the project planner
 
 📝 Secretary - Chakaya
-Takes notes during meetings.
-Summarises key action points afterwards
+* Takes notes during meetings.
+* Summarises key action points afterwards
 
 🎙️ Chair - Priya
-Organises and leads the meetings with Passiv
+* Organises and leads the meetings with Passiv
 
 
 ## 📄 Meeting Notes
