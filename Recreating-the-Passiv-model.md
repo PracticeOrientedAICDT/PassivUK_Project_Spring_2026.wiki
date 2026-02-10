@@ -22,7 +22,7 @@ Passiv model explicitly outputs:
 Potential ML models for time series forecasting: ([source](https://www.geeksforgeeks.org/machine-learning/exploring-machine-learning-approaches-for-time-series/))
 * Multi-Layer Perceptron (MLP) - feed-forward NN
 * Recurrent Neural Networks (RNNs) - maintains hidden state that captures info about previous parts of sequence
-* LSTM
+* Long Short-Term Memory (LSTM) networks - improved RNNs which keep information over longer periods
 * CNNs - 
 * Decision Tree models - e.g. Random Forest or Gradient Boosting
 * Transformers
