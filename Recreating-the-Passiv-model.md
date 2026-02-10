@@ -7,8 +7,17 @@ Two part model:
 
 
 ## 1 - Forecasting
+Forecast 30 hour future window of house temperature from the current timestep, using:
+* Desired heating setpoint at times in the future
+* Time of use tariff (if any) at times in the future
+* Demand response restrictions at times in the future (probably out of scope here, but shown on second slide)
+* Weather forecast for times in the future
+* Current "temperature state" of the house, e.g. current room temp, radiator temp, wall temp
+* Learned house model (time constants for heat transfer between temperature vector elements)
 
-
+Passiv model explicitly outputs:
+* Predicted temperature as a function of time (room temperature, radiator temperature)
+* Predicted heat pump power consumption and heat production as a function of time
 
 ## 2 - Model predictive control
 [Model Predictive Control (MPC)](https://en.wikipedia.org/wiki/Model_predictive_control) controls a process while satisfying a set of constraints
