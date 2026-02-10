@@ -19,6 +19,19 @@ Passiv model explicitly outputs:
 * Predicted temperature as a function of time (room temperature, radiator temperature)
 * Predicted heat pump power consumption and heat production as a function of time
 
+Potential ML models for time series forecasting: ([source](https://www.geeksforgeeks.org/machine-learning/exploring-machine-learning-approaches-for-time-series/))
+* Multi-Layer Perceptron (MLP) - feed-forward NN
+* Recurrent Neural Networks (RNNs) - maintains hidden state that captures info about previous parts of sequence
+* LSTM
+* CNNs - 
+* Decision Tree models - e.g. Random Forest or Gradient Boosting
+* Transformers
+
+Hybrid approaches (ML-classical approaches):
+Based on [ARIMA (AutoRegressive Integrated Moving Average)](https://www.geeksforgeeks.org/machine-learning/python-arima-model-for-time-series-forecasting/)
+* ARIMA-ANN
+* ARIMA-SVR
+
 ## 2 - Model predictive control
 [MPC](https://en.wikipedia.org/wiki/Model_predictive_control) controls a process while satisfying a set of constraints
 * i.e. control the operation of a heat pump while constrained to meet user set points and minimise cost/energy etc
