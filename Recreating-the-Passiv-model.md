@@ -37,3 +37,4 @@ Based on [ARIMA (AutoRegressive Integrated Moving Average)](https://www.geeksfor
 * i.e. control the operation of a heat pump while constrained to meet user set points and minimise cost/energy etc
 * "The main advantage of MPC is the fact that it allows the current timeslot to be optimized, while keeping future timeslots in account."
 
+Passiv specified they use "controlled-variable gradient descent"
