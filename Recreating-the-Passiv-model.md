@@ -19,7 +19,7 @@ Passiv model explicitly outputs:
 * Predicted temperature as a function of time (room temperature, radiator temperature)
 * Predicted heat pump power consumption and heat production as a function of time
 
-Potential ML models for time series forecasting: 
+### Potential ML models for time series forecasting: 
 * Multi-Layer Perceptron (MLP) - feed-forward NN
 * Recurrent Neural Networks (RNNs) - maintains hidden state that captures info about previous parts of sequence
 * Long Short-Term Memory (LSTM) networks - improved RNNs which keep information over longer periods
@@ -33,7 +33,7 @@ Sources:
 * [RNNs vs LSTMs vs GRUs vs Transformers](https://www.geeksforgeeks.org/deep-learning/rnn-vs-lstm-vs-gru-vs-transformers/)
 * [RNN tutorial with good explanation of RNNs vs LSTMs/GRUs](https://www.codecademy.com/article/rnn-py-torch-time-series-tutorial-complete-guide-to-implementation)
 
-Hybrid approaches (ML-classical approaches):
+### Hybrid approaches (ML-classical approaches):
 Based on [ARIMA (AutoRegressive Integrated Moving Average)](https://www.geeksforgeeks.org/machine-learning/python-arima-model-for-time-series-forecasting/)
 * ARIMA-ANN
 * ARIMA-SVR
