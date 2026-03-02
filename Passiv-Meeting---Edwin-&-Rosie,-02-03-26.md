@@ -11,7 +11,12 @@ Questions and discussion followed two themes: data contents and the Passiv model
 
 ## More data?
 * Patterns with user interactions; when they do things etc
-* Priya thinks - more data would be beneficial, this would happen next Monday
+* Priya thinks - more data would be beneficial
+* We don't have power data in our datasets
+    * They could add a variable like this
+    * But each heat pump is very different so may need to filter to a side set
+* Colleague away, would take till Monday
+* Could have more homes as well
 * Plan for Monday:
     * Power data
     * User interaction data + existing data
@@ -34,11 +39,6 @@ Questions and discussion followed two themes: data contents and the Passiv model
 ## Power and making a temperature predicting/power predicting model
 * They don't really see the point in us doing this, reinventing the wheel
 * They tell it the physics and house warming properties etc
-* We don't have power data in our datasets
-    * They could add a variable like this
-    * But each heat pump is very different so may need to filter to a side set
-* Colleague away, would take till Monday
-* Could have more homes as well
 
 ## Model API update:
 * IT haven't been super helpful in doing the access
