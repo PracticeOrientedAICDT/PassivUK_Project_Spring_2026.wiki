@@ -47,7 +47,7 @@ Questions and discussion followed two themes: data contents and the Passiv model
 * Hoping! Early this week! Hopefully Wednesday
  
 ## Two halves to model:
-* Characterising data to predict how home responds to power
-* Controlling heat pump and what you want the power profile to be
+1. Characterising data to predict how home responds to power
+2. Controlling heat pump and what you want the power profile to be
 * May need to give us learned parameters for each home; so can run the model for a specific home in our list
  
