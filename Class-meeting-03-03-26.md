@@ -17,3 +17,6 @@
     - Quant/Qual; exploratory; in depth etc?
     - He could review this before we go to Passiv
     - Preferably by next week!
+
+Think about the questions we should want to ask?
+- What would a user do after seeing a figure/information/etc?
