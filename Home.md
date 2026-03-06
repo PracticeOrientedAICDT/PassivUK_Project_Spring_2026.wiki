@@ -3,21 +3,21 @@ Welcome to the PassivUK_Project_Spring_2026 wiki!
 ## Project Roles
 These rotate fortnightly (every 2 weeks)
 
-🎙️ Chair - Izzy
-(w/c 09/03 - Chakaya)
+🎙️ Chair - Chakaya
+(w/c 09/03 - Abby)
 * Organises and leads the meetings with Passiv
 
-🧩 Code Control - Chakaya
-(w/c 09/03 - Abby)
+🧩 Code Control - Abby
+(w/c 09/03 - Priya)
 * Keeps GitHub tidy, adds any features, helps with merges
 
-📝 Secretary - Abby
-(w/c 09/03 - Priya)
+📝 Secretary - Priya
+(w/c 09/03 - Izzy)
 * Takes notes during meetings.
 * Summarises key action points afterwards
 
-📋 Scrum Master - Priya
-(w/c 09/03 - Izzy)
+📋 Scrum Master - Izzy
+(w/c 09/03 - Chakaya)
 * Creates and assigns tickets.
 * Keeps track of progress in the project planner
 
