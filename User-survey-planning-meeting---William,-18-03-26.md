@@ -6,3 +6,6 @@
     * "true" customers: users, etc
     * and "heat pump experts": they are more likely to respond, but may be skewed with extra knowledge or a financial incentive to respond
 
+### To do:
+- send William draft survey
+- send William draft email to send over (motivation, explain who we are)
