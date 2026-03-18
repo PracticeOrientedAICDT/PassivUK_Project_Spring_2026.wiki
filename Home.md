@@ -30,6 +30,7 @@ These rotate fortnightly (every 2 weeks)
 * [[Passiv Meeting - Edwin & Rosie, 23/02/2026]]
 * [[Passiv Meeting - Edwin & Rosie, 02/03/26]]
 * [[Class meeting 03 03 26]] - Discussion about user survey
+* [[User survey planning meeting - William, 18/03/26]]
 
 ## Passiv Data
 * [Passiv Data](https://uob.sharepoint.com/:f:/r/teams/grp-grp-passiv/Shared%20Documents/General/Passiv%20Data?csf=1&web=1&e=OuqbPf)
