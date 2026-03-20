@@ -15,7 +15,7 @@ When a user increases goal temperature for current time when heating is already 
     - Ability to set override/boost temperature and duration which is separate to the schedule
 - Ability to pretend an override/boost will happen, and have model predict as if it doesn't know that (so can start simulation earlier and see the change in behaviour clearer) 
     - This fundamentally changes how the model works, so probably not that one
-- Run a three stage simulation process see (here)[Three stage simulation plan]
+- Run a three stage simulation process see [here](https://github.com/PracticeOrientedAICDT/PassivUK_Project_Spring_2026/wiki/Modelling-boosts-using-Passiv-API#three-stage-simulation-plan)
 
 ## Might also need:
 - Set start flow power in/out, temperature etc (or at least understand if this is consistently initialised)
