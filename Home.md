@@ -43,6 +43,10 @@ These rotate fortnightly (every 2 weeks)
 
 *** 
 
+## Methods
+- [[Modelling boosts using Passiv API]]
+
+*** 
 
 ## 🐞 Coding Best Practices
 * [[Our Approach]]
