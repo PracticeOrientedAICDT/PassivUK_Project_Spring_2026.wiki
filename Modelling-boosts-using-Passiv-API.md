@@ -20,6 +20,7 @@ When a user increases goal temperature for current time when heating is already 
 ## Might also need:
 - Set start flow power in/out, temperature etc (or at least understand if this is consistently initialised)
 
+
 ## Three stage simulation plan
 Run 5 API calls in total, all starting from the same inital fixed conditions at midnight.
 Stage 1 is shared — midnight to 07:15, base schedule only. Both scenarios are identical here so we only run it once. At the end we read off the room and tank temps to use as starting conditions for Stage 2.
