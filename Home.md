@@ -39,7 +39,7 @@ These rotate fortnightly (every 2 weeks)
 
 ## 📚 Literature Review
 - [[Exploring home heating practices -- UCL thesis]]
-- [[Recreating the Passiv model]]
+- [Recreating the Passiv model](https://uob.sharepoint.com/:t:/r/teams/grp-grp-passiv/Shared%20Documents/General/Recreating%20the%20Passiv%20model.md?csf=1&web=1&e=UV0sMM)
 
 *** 
 
